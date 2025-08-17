@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pokémon Index</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Pokémon Index</h1>
+    <input type="text" id="search-bar" placeholder="Search for a Pokémon...">
+    <table id="pokemon-table">
+        <thead>
+            <tr>
+                <th data-sort="id">ID</th>
+                <th data-sort="name">Name</th>
+                <th>Image</th>
+                <th data-sort="type">Types</th>
+                <th data-sort="weakness">Weaknesses</th>
+                <th data-sort="hp">HP</th>
+                <th data-sort="attack">Attack</th>
+                <th data-sort="defense">Defense</th>
+                <th data-sort="special-attack">Sp. Atk</th>
+                <th data-sort="special-defense">Sp. Def</th>
+                <th data-sort="speed">Speed</th>
+                <th data-sort="catch-rate-full">Catch Rate (Full HP)</th>
+                <th data-sort="catch-rate-half">Catch Rate (Half HP)</th>
+            </tr>
+        </thead>
+        <tbody id="pokemon-table-body">
+        </tbody>
+    </table>
+    <script src="script.js"></script>
+</body>
+</html>
